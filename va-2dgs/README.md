@@ -1,7 +1,7 @@
 # VA-2DGS: Visibility-Aware 2D Gaussian Splatting
 
 Plant reconstruction code adapted from [2D Gaussian Splatting](https://github.com/hbb1/2d-gaussian-splatting).
-The directory name `oa-2dgs` preserves the local project name. This is a source snapshot of the plant-specific implementation, not the upstream official 2DGS repository.
+The directory name `va-2dgs` follows the method name. This is a source snapshot of the plant-specific implementation, not the upstream official 2DGS repository.
 
 ## Main changes
 
@@ -40,7 +40,7 @@ For example, image `0001.jpg` must have mask `0001.png`. Use the same geometry a
 
 ## Training
 
-Run from this `oa-2dgs` directory. Replace the example paths with your own paths.
+Run from this `va-2dgs` directory. Replace the example paths with your own paths.
 
 ```powershell
 # Current implementation without the plant-specific switches
