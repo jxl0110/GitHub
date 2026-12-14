@@ -1,0 +1,50 @@
+{
+  "Broccoli 5": {
+    "display_color_cap_mm": 6,
+    "projection_axis": 1,
+    "box_mm": [
+      -78,
+      34,
+      89,
+      140
+    ],
+    "whole": {
+      "reference_points": 672255,
+      "means_mm": [
+        3.526601747821893,
+        3.0441247419789756
+      ]
+    },
+    "local": {
+      "reference_points": 145130,
+      "means_mm": [
+        3.423594373806388,
+        3.1003177644015474
+      ]
+    }
+  },
+  "Rice 5": {
+    "display_color_cap_mm": 40,
+    "projection_axis": 1,
+    "box_mm": [
+      102,
+      245,
+      182,
+      338
+    ],
+    "whole": {
+      "reference_points": 933198,
+      "means_mm": [
+        23.052708828794795,
+        22.141519298835114
+      ]
+    },
+    "local": {
+      "reference_points": 50192,
+      "means_mm": [
+        21.227528593426047,
+        20.676920822550503
+      ]
+    }
+  }
+}
